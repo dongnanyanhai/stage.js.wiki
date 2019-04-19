@@ -1,6 +1,6 @@
 stage.js 官方文档中关于初始化的介绍比较简单，从代码分析，stage.js的初始化有下面几种情况
 
-### 第一，未指定canvas；
+##### 第一，未指定canvas；
 
 未指定canvas给stage.js时，stage.js会自动建立一个canvas附加到document下，并且这个canvas的宽高为屏幕可是区域100%
 
@@ -35,4 +35,5 @@ Stage(function(stage) {
 
 });
 
-### 第二，提供canvas id；
+
+##### 第二，提供canvas id；
