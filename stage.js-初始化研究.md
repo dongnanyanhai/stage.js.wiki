@@ -16,14 +16,23 @@ width 和 height 可以直接填设计稿的宽高尺寸，stage.js会根据浏�
 * 当宽不为0，高为0时，以宽为准进行计算，stage.viewbox(1080,0);
 * 当宽为0，高不为0时，以高为准进行计算，stage.viewbox(0,1920);
 
+
 Stage(function(stage) {
+  
   // 仅当width 和 height 都为“数值”类型时，viewbox才会生效；
+  
   // 当宽、高都不为0时，stage.js自动根据浏览器展示范围宽高进行调整，或以宽为准进行计算，或以高为准进行计算
+  
   // stage.viewbox(1080,1920);
+  
   // 当宽不为0，高为0时，以宽为准进行计算
+  
   // stage.viewbox(1080,0);
+  
   // 当宽为0，高不为0时，以高为准进行计算
+  
   // stage.viewbox(0,1920);
+
 });
 
 ### 第二，提供canvas id；
