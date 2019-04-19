@@ -39,11 +39,15 @@ Stage(function(stage) {
 
 ```<canvas id="game" width="200" height="200"></canvas>```
 
+或：
+```<canvas id="game" style="width: 100px;height: 100px;"></canvas>```
+
+或：
+```<canvas id="game" style="width: 100%;height: 100%;"></canvas>```
+
 则stage.js将会直接将canvas的宽高各乘以window.devicePixelRatio，然后在浏览器进行展示。
 
 这个时候stage内的图片、精灵，其宽高需要开发者自行计算（自行乘以window.devicePixelRatio）。
-
-
 
 ```
 <canvas id="game"></canvas>
